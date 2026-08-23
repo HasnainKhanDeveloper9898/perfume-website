@@ -1,0 +1,58 @@
+const perfumes = [
+  {
+    id: 1,
+    name: "Stygian Noir",
+    category: "Men",
+    price: "Rs. 4,999",
+    image: "/image/products/men-1-hover.jpg",
+    hoverImage: "/image/products/men-3-hover.jpg",
+    badge: "New",
+  },
+  {
+    id: 2,
+    name: "Stygian Oud",
+    category: "Men",
+    price: "Rs. 5,499",
+    image: "/image/products/women-2-hover.jpg",
+    hoverImage: "/image/products/women-1-hover.jpg",
+    badge: "New",
+  },
+  {
+    id: 3,
+    name: "Stygian Rose",
+    category: "Women",
+    price: "Rs. 4,999",
+    image: "/image/products/bundles-2.jpg",
+    hoverImage: "/image/products/bundles-3-hover.jpg",
+    badge: "New",
+  },
+  {
+    id: 4,
+    name: "Stygian Bloom",
+    category: "Women",
+    price: "Rs. 5,499",
+    image: "/image/products/women-1.jpg",
+    hoverImage: "/image/products/women-3-hover.jpg",
+    badge: "New",
+  },
+  {
+    id: 5,
+    name: "Stygian Black",
+    category: "Men",
+    price: "Rs. 5,999",
+    image: "/image/products/men-2.jpg",
+    hoverImage: "/image/products/men-3-hover.jpg",
+    badge: "New",
+  },
+  {
+    id: 6,
+    name: "Stygian Velvet",
+    category: "Women",
+    price: "Rs. 5,999",
+    image: "/image/products/bundles-1.jpg",
+    hoverImage: "/image/products/bundles-3.jpg",
+    badge: "New",
+  },
+];
+
+export default perfumes;
