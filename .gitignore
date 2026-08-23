@@ -41,3 +41,15 @@ yarn-error.log*
 next-env.d.ts
 
 /src/generated/prisma
+
+# Local database
+dev.db
+prisma/dev.db
+*.db
+*.db-journal
+
+# AI tool files.agents/.claude/.windsurf/
+
+# Next.js
+.next/
+node_modules/
